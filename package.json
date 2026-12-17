@@ -1,0 +1,1 @@
+{"description":"Non-custodial smart-wallet frontend for poidh (Safe, ERC-4337, EIP-7702)","devDependencies":{"ethers":"^6.13.4","ganache":"^7.9.2","solc":"^0.8.24"},"license":"MIT","name":"poidh-smart-wallets","private":true,"scripts":{"serve":"npx --yes serve . -l 3000","test":"node test/e2e.mjs"},"type":"module","version":"0.1.0"}

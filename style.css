@@ -1,0 +1,12 @@
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#0b0f17;color:#e8edf7}
+main{max-width:860px;margin:0 auto;padding:28px 18px 48px}header{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.logo{font-size:42px;color:#7ee2a8}h1{margin:0;font-size:30px}header p{margin:4px 0;color:#93a3bd}
+.pill{margin-left:auto;color:#7ee2a8;border:1px solid #245c3d;padding:8px 12px;border-radius:999px;text-decoration:none}
+.card{background:#121927;border:1px solid #22304a;border-radius:16px;padding:20px;margin:18px 0}
+h2{margin-top:0;font-size:19px}label{display:block;margin:12px 0;color:#b9c6dc;font-size:14px}
+input,textarea,select{width:100%;margin-top:6px;padding:11px;border-radius:10px;border:1px solid #2b3c5c;background:#0b1220;color:#fff;font:inherit}
+button{background:#37c978;color:#04140a;border:0;padding:11px 16px;border-radius:10px;font-weight:700;cursor:pointer;margin:6px 6px 6px 0}
+button.ghost{background:#1a2740;color:#dbe7ff;border:1px solid #2b3c5c}button:disabled{opacity:.5}
+.row{display:flex;gap:14px}.row>*{flex:1}.wrap{flex-wrap:wrap}.wrap button{flex:1 1 200px}
+.mono{font-family:ui-monospace,monospace;word-break:break-all}.muted{color:#93a3bd}.small{font-size:13px}
+pre{white-space:pre-wrap;word-break:break-word;background:#0b1220;border-radius:10px;padding:14px;min-height:90px}

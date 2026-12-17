@@ -1,0 +1,26 @@
+
+> poidh-smart-wallets@0.1.0 test
+> node test/e2e.mjs
+
+This version of µWS is not compatible with your Node.js build:
+
+Error: Cannot find module '../binaries/uws_linux_x64_137.node'
+Require stack:
+- /home/hatch/workspace/poidh-scout/app/node_modules/ganache/node_modules/@trufflesuite/uws-js-unofficial/src/uws.js
+- /home/hatch/workspace/poidh-scout/app/node_modules/ganache/dist/node/core.js
+Falling back to a NodeJS implementation; performance may be degraded.
+
+
+PASS 1. contract smart wallet direct createSoloBounty reverts (msg.sender != tx.origin)
+PASS 2. operator funded exactly reward + buffer from smart wallet
+PASS 3. bounty created by operator, id=1
+PASS 4. claim NFT escrowed in protocol
+PASS 5. acceptClaim sends NFT to issuer (operator)
+PASS 6. claimant credited reward - 2.5% fee
+PASS 7. winning NFT delivered to smart wallet
+PASS 8. smart wallet NFT balance = 1
+PASS 9. claimant pull-withdrawal works
+PASS 10. operator swept to dust, residual back in smart wallet
+PASS 11. cancel refunds reward to operator for sweep
+
+E2E OK: 11/11 checks passed (local ganache, replica contracts)

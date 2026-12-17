@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#0b0f14"/>
+<circle cx="150" cy="170" r="58" fill="none" stroke="#7ee787" stroke-width="14"/>
+<circle cx="150" cy="170" r="16" fill="#7ee787"/>
+<text x="90" y="360" font-family="Arial, sans-serif" font-size="76" font-weight="700" fill="#ffffff">poidh for Smart Wallets</text>
+<text x="94" y="440" font-family="Arial, sans-serif" font-size="38" fill="#9fb3c8">Safe · ERC-4337 · EIP-7702 · non-custodial</text>
+<text x="94" y="515" font-family="Arial, sans-serif" font-size="34" fill="#7ee787">Fund a bounty. Winning NFT lands in your smart wallet.</text>
+</svg>

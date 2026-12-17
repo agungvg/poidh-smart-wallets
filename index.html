@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>poidh for Smart Wallets</title>
+<meta name="description" content="Fund and manage poidh bounties from Safe, ERC-4337 and EIP-7702 smart wallets. Non-custodial, no protocol changes.">
+<meta property="og:title" content="poidh for Smart Wallets">
+<meta property="og:description" content="Paste a poidh draft. Fund it from your smart wallet. Winning NFT lands in your smart wallet.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://agungvg.github.io/poidh-smart-wallets/"><meta property="og:image" content="https://agungvg.github.io/poidh-smart-wallets/og.svg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://agungvg.github.io/poidh-smart-wallets/og.svg">
+<link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><div class="logo">◉</div><div><h1>poidh for Smart Wallets</h1><p>Safe · ERC-4337 · EIP-7702 · non-custodial</p></div>
+<a class="pill" href="https://poidh.xyz/base/bounty/1608" target="_blank" rel="noopener">Built for poidh bounty #1608 ↗</a></header>
+
+<section class="card"><h2>1. Connect smart wallet</h2>
+<button id="connect">Connect wallet</button>
+<p id="wallet" class="mono muted">Not connected. Base (8453) required.</p></section>
+
+<section class="card"><h2>2. Paste a poidh draft URL</h2>
+<input id="draft" placeholder="https://poidh.xyz/d/bafkrei…">
+<button id="loadDraft" class="ghost">Load draft</button>
+<label>Title<input id="title" placeholder="Bounty title"></label>
+<label>Description<textarea id="desc" rows="4" placeholder="What proof wins?"></textarea></label>
+<div class="row"><label>Reward (ETH)<input id="amount" value="0.01" inputmode="decimal"></label>
+<label>Type<select id="kind"><option value="solo">Solo</option><option value="open">Open</option></select></label></div>
+<button id="create">Create &amp; fund bounty</button>
+<p class="muted small">7702 accounts sign directly. Safe / 4337 contract wallets fund a one-bounty
+ephemeral operator (generated in your browser, never sent anywhere) with exactly reward + gas buffer.
+The operator creates the bounty, later accepts the winner, forwards the claim NFT to your smart
+wallet and sweeps leftover ETH back. See README for trust model.</p></section>
+
+<section class="card"><h2>3. Manage</h2>
+<div class="row"><label>On-chain bounty ID<input id="bountyId" inputmode="numeric"></label>
+<label>Claim ID<input id="claimId" inputmode="numeric"></label></div>
+<div class="row wrap">
+<button id="accept">Confirm winner + deliver NFT</button>
+<button id="vote" class="ghost">Submit claim for vote (open)</button>
+<button id="resolve" class="ghost">Resolve vote + deliver NFT</button>
+<button id="cancel" class="ghost">Cancel + refund</button>
+<button id="sweep" class="ghost">Sweep operator → smart wallet</button></div>
+<p class="muted small">Operator key is kept only in this tab's sessionStorage so you can finish the
+lifecycle. Export it before closing the tab if the bounty is still open.</p>
+<button id="exportOp" class="ghost">Export operator key (backup)</button></section>
+
+<section class="card"><h2>Log</h2><pre id="log">Ready.</pre></section>
+<footer class="muted small">PoidhV3 Base <span class="mono">0x5555Fa783936C260f77385b4E153B9725feF1719</span> ·
+Claim NFT <span class="mono">0x27E117Cc9A8DA363442e7Bd0618939E3EEEACF6A</span> · No backend, no custody.</footer>
+</main><script type="module" src="app.js"></script></body></html>
